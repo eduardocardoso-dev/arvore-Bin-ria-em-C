@@ -2,7 +2,7 @@
 
 Este projeto implementa uma **Árvore Binária de Busca (Binary Search Tree - BST)** utilizando a linguagem **C**.  
 O objetivo é demonstrar conceitos fundamentais de **estruturas de dados**, como inserção, busca e manipulação de árvores.
-
+Projeto para prática de Git e GitHub.
 ---
 
 # 📂 Estrutura do Projeto
